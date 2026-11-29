@@ -23,7 +23,7 @@ print(info)                                                     #{'name': 'Karan
 info = {'name':'Karan', 'age':19, 'eligible':True}
 print(info['name'])                                             #Karan
 print(info.get('eligible'))                                     #True
-# if we want to throw an error for nor-existing key in dictionary, then use [] method, if we dont want error to occur then use .get() method{.get() method gives'none' for non existing key}
+# if we want to throw an error for non-existing key in dictionary, then use [] method, if we dont want error to occur then use .get() method{.get() method gives'none' for non existing key}
 
 # II. Accessing multiple values:
 # We can print all the values in the dictionary using values() method.

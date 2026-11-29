@@ -30,7 +30,7 @@ print(cities)                                                        #{'Berlin',
 cities = {"Tokyo", "Madrid", "Berlin", "Delhi"}
 cities2 = {"Tokyo", "Seoul", "Kabul", "Madrid"}
 cities3 = cities.intersection(cities2)
-print(cities3)                                                       #cities = {"Tokyo", "Madrid", "Berlin", "Delhi"}
+print(cities3)                                                       #{'Tokyo', 'Madrid'}}
 
 cities = {"Tokyo", "Madrid", "Berlin", "Delhi"}
 cities2 = {"Tokyo", "Seoul", "Kabul", "Madrid"}
@@ -82,7 +82,7 @@ print(cities.isdisjoint(cities2))                                     #False
 
 cities = {"tokyo", "madrid", "Berlin", "Delhi"}
 cities2 = {"Tokyo", "Seoul", "Kabul", "Madrid"}
-print(cities.isdisjoint(cities2))                                     #True, bcz now they dont have anything ina common
+print(cities.isdisjoint(cities2))                                     #True, bcz now they dont have anything in common
 
 
 # issuperset():
