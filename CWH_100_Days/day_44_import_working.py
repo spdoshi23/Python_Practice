@@ -77,3 +77,38 @@ print(math.nan, type(math.nan))                #nan <class 'float'>
 # this will import welcome and greeting function/variable from alpha file
 # then we can use this as:
 # alpha.welcome()
+
+# Built-in, external and user-defined modules
+
+# 1. Built-in / standard library modules
+# Available with Python
+# Examples:
+# import math
+# import random
+# import os
+# import datetime
+# import statistics
+# These are included in Python's standard library. We don't need to install them separately.
+
+
+# 2. External modules
+# Usually installed separately
+# These are developed by other people or organizations.
+# Examples:
+# - numpy — numerical computing
+# - pandas — data analysis
+# - requests — HTTP requests
+# - streamlit — web applications
+
+# We can install packages using pip:
+# pip install numpy
+# Then:
+# import numpy
+
+
+# 3. User-defined modules
+# Created by us
+# These are Python files that we create ourselves.
+
+
+
