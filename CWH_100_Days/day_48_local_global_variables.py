@@ -42,10 +42,10 @@ print(f"The GLOBAL k is {k}")                            # The GLOBAL k is 4
 p = 10                                                   # global variable
 def my_function():
   global p
-  p = 5                                                  # this will change the value of the global variable x
+  p = 5                                                  # this will change the value of the global variable p
   q = 5                                                  # local variable
 my_function()
-print(x)                                                 # prints 5
+print(p)                                                 # prints 5
 # print(q)                                               # this will cause an error because y is a local variable and is not accessible outside of the function
 # In this example, we used the global keyword to declare that we want to modify the global variable x from within the function. 
 # As a result, the value of x is changed to 5.
