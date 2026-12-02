@@ -1,12 +1,10 @@
-l = [1,2,3,4,5,6]
+x = 10 # global variable
 
-count = 0
-sum = 0
+def my_function():
+  global x
+  x = 5 # this will change the value of the global variable x
+  y = 5 # local variable
 
-for i in l:
-    count = count + 1
-    sum = sum + i
-
-print(count)
-print(sum)
-                       
+my_function()
+print(x) # prints 5
+# print(y) # this will cause an error because y is a local variable and is not accessible outside of the function
