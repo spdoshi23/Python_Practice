@@ -44,13 +44,3 @@ for line in lines:
     f.write(line + '\n')
 f.close()
 
-
-
-
-
-
-
-
-
-
-
