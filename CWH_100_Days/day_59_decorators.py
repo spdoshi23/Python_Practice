@@ -26,6 +26,9 @@ def greet(fx):
         print("Thanks for using this function")
     return mfx
 
+# return mfx → returns the function.
+# return mfx() → executes the function and returns its result.
+
 @greet
 def hello():
     print("Hello World")
