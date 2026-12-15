@@ -70,6 +70,14 @@ def my_function(a, b):
 # They are used for a variety of purposes, such as logging, memoization, access control, and more. 
 # They are a powerful tool that can be used to make your code more readable, maintainable, and extendable.
 
+def decorator(fx):
+    def wrapper(*args, **kwargs):
+        print("Function execution starts")
+        fx(*args, **kwargs)
+        print("Function execution ends.")
+    return wrapper
+@decorator
+def sub(x, y):
+    print(x-y)
 
-
-
+sub(5, 2)
