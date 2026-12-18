@@ -8,6 +8,7 @@
 
 
 # Public Access Specifier in Python
+
 # All the variables and methods (member functions) in python are by default 'public'. 
 # Any instance variable in a class followed by the ‘self’ keyword ie. self.var_name are public accessed.
 
@@ -23,6 +24,7 @@ print(obj.name)                             # Harry
 
 
 # Private Access Modifier
+
 # By definition, Private members of a class (variables or methods) are those members which are only accessible inside the class. 
 # We cannot use private members outside of class.
 
@@ -65,6 +67,7 @@ print(obj1.__funName())                     # AttributeError: 'student' object h
 # If we try to access or to inherit the properties of private members to child class (derived class), Then it will show the error.
 
 # Name mangling
+
 # Name mangling in Python is a technique used to protect class-private and superclass-private attributes from being accidentally overwritten by subclasses. 
 # Names of class-private and superclass-private attributes are transformed by the addition of a single leading underscore and a double leading underscore respectively.
 
@@ -83,7 +86,8 @@ print(my_object._MyClass__mangled_attribute) # Output: I am a mangled attribute
 # The attribute __mangled_attribute is private and its name is "mangled" to _MyClass__mangled_attribute, so it can't be accessed directly from outside the class, but you can access it by calling _MyClass__mangled_attribute
 
 
-# Protected Access Modifier
+# Protected Access Modifier     -- "You're technically allowed to access this, but you probably shouldn't. It's intended for internal use or subclass implementation."
+
 # In object-oriented programming (OOP), the term "protected" is used to describe a member (i.e., a method or attribute) of a class that is intended to be accessed only by the class itself and its subclasses. 
 # In Python, the convention for indicating that a member is protected is to prefix its name with a single underscore (_). 
 # For example, if a class has a method called _my_method, it is indicating that the method should only be accessed by the class itself and its subclasses.
