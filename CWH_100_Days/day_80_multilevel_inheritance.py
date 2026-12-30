@@ -46,13 +46,17 @@ o.show_details()
 
 print(GoldenRetriever.mro())
 
+# In this example, we have three classes: Animal, Dog, and GoldenRetriever. 
+# The Dog class inherits from the Animal class, and the GoldenRetriever class inherits from the Dog class.
+# Now, when we create an object of the GoldenRetriever class, it has access to all the attributes and methods of the Animal class and the Dog class. 
+# We can also see that the GoldenRetriever class has its own attributes and methods that are specific to the class.
 
 
+# Another important aspect of multilevel inheritance is that it allows us to reuse code and avoid repeating the same logic multiple times. 
+# This can lead to better maintainability and readability of your code, as we can abstract away complex logic into base classes and build upon them.
 
 
-
-
-
-
+# In conclusion, multilevel inheritance is a powerful feature in object-oriented programming that allows us to create complex and intricate classes by building upon existing ones. 
+# It provides the benefits of code reuse, maintainability, and readability, while also requiring careful consideration to avoid potential problems.
 
 
